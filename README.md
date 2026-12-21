@@ -1,3 +1,5 @@
+> **Archived note:** Active development moved into [invaria v1.1.0](https://github.com/zuhalsicim/invaria) (`stats.paired_release_gate` and `invaria.adapters.inspect_ai`).
+
 # release-gate
 
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Release%20Gate%20for%20Model%20Evals-blue?logo=github)](https://github.com/marketplace/actions/release-gate-for-model-evals)
