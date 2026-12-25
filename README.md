@@ -4,6 +4,9 @@
 
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Release%20Gate%20for%20Model%20Evals-blue?logo=github)](https://github.com/marketplace/actions/release-gate-for-model-evals)
 [![ci](https://github.com/zuhalsicim/release-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/zuhalsicim/release-gate/actions/workflows/ci.yml)
+[![Latest Release](https://img.shields.io/github/v/release/zuhalsicim/release-gate)](https://github.com/zuhalsicim/release-gate/releases/latest)
+[![Hugging Face Space](https://img.shields.io/badge/Hugging_Face-Space-yellow)](https://huggingface.co/spaces/ZuhalSicim/release-gate)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-release--gate-1d4ed8)](https://zuhalsicimkaradavut.com/projects/release-gate/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 **GitHub Action:** [GitHub Marketplace](https://github.com/marketplace/actions/release-gate-for-model-evals) · **Live demo:** [HF Space](https://huggingface.co/spaces/ZuhalSicim/release-gate) · **Project page & proof:** [zuhalsicimkaradavut.com/projects/release-gate](https://zuhalsicimkaradavut.com/projects/release-gate/) · **Author:** [Zuhal Karadavut (Zuhal Sicim · @zuhalsicim)](https://zuhalsicimkaradavut.com)
