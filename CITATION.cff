@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "release-gate"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Karadavut
+    given-names: Zuhal
+    orcid: "https://orcid.org/0009-0008-0228-3282"
+repository-code: "https://github.com/zuhalsicim/release-gate"
+license: Apache-2.0
+abstract: "Statistical CI release gate for paired LLM benchmarks using exact sign tests and Tango paired confidence intervals."
